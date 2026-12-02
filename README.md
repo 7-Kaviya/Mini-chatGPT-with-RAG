@@ -1,4 +1,5 @@
 # 🤖 Mini ChatGPT – Local AI Chatbot with RAG
+Deployment preview: https://mini-chatgpt-with-rag-fmhja9amjirgfye7y7ycvy.streamlit.app/
 
 A free, locally running ChatGPT-like application built using **Python, Streamlit, Ollama, Llama 3.2 and ChromaDB**.
 

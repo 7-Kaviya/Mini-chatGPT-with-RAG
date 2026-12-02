@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+venv/
+__pycache__/
+.env
+*.pyc
+.DS_Store
+
+chat_history.json
+chroma_db/
+venv/
+__pycache__/
+*.pyc
